@@ -1,0 +1,63 @@
+{
+  "currentVersion": 8,
+  "formatListVersion": 0,
+  "full": {
+    "version": 8,
+    "file": "full-8.json.gz",
+    "sha256": "356165bb090069fd2b9d52e32d49e6ac4369d6d0ad12ee01625835378b021552",
+    "bytes": 376407,
+    "thumbsFile": null,
+    "thumbsBytes": null
+  },
+  "deltas": [
+    {
+      "from": 1,
+      "to": 2,
+      "file": "delta-1-2.json.gz",
+      "sha256": "39a9274dffb2afd60475d1cde088816b58e532efd80d2144a0e4e80c1a19c529",
+      "bytes": 175659
+    },
+    {
+      "from": 2,
+      "to": 3,
+      "file": "delta-2-3.json.gz",
+      "sha256": "a73c2af5d3169782e693f2f1fea26a0f28c353767bad2fbb2b77621781bc4a2f",
+      "bytes": 155845
+    },
+    {
+      "from": 3,
+      "to": 4,
+      "file": "delta-3-4.json.gz",
+      "sha256": "820d620abd781bc2f2a582958d2a5580fc6d3804bb98cd1f4052289aad4f033a",
+      "bytes": 124116
+    },
+    {
+      "from": 4,
+      "to": 5,
+      "file": "delta-4-5.json.gz",
+      "sha256": "dbc418bc2d9fc24c9e3d811b6ec108685d034328b43243d68ea622c4af32adba",
+      "bytes": 12063
+    },
+    {
+      "from": 5,
+      "to": 6,
+      "file": "delta-5-6.json.gz",
+      "sha256": "56e0b659e1738049d60fdbec634e66d4d4dc54fb67162b60f272ba50afab6bf8",
+      "bytes": 1188
+    },
+    {
+      "from": 6,
+      "to": 7,
+      "file": "delta-6-7.json.gz",
+      "sha256": "29b208a9f77a229fe733b1764ada2567da12bb7c1aafaf5db1e74116fa1f97fd",
+      "bytes": 9482
+    },
+    {
+      "from": 7,
+      "to": 8,
+      "file": "delta-7-8.json.gz",
+      "sha256": "0d72006e20ca45e947d4be074ccaef2d462cd936e4ef257eb2e6582b5bdec85d",
+      "bytes": 80172
+    }
+  ]
+}
