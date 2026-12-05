@@ -1,11 +1,11 @@
 {
-  "currentVersion": 11,
+  "currentVersion": 12,
   "formatListVersion": 0,
   "full": {
-    "version": 11,
-    "file": "full-11.json.gz",
-    "sha256": "8ac90d508a57c56aa89261fdca4db6e5218d98e48ff9555a49ed06364e8589a2",
-    "bytes": 376646,
+    "version": 12,
+    "file": "full-12.json.gz",
+    "sha256": "de0289df73a12208e16270963e92b3e7e203d5269f8e657c9c34e17b6c2f525e",
+    "bytes": 391439,
     "thumbsFile": null,
     "thumbsBytes": null
   },
@@ -79,6 +79,13 @@
       "file": "delta-10-11.json.gz",
       "sha256": "abfdadfc4cd929473ea1bb5eeb9edff6c5f586c8260c7f681c9c5e762159b80c",
       "bytes": 24991
+    },
+    {
+      "from": 11,
+      "to": 12,
+      "file": "delta-11-12.json.gz",
+      "sha256": "0b32c6ea650244411607fa4bc55531579d2b6fbe71a8198bc77ebe8db127a9d1",
+      "bytes": 17135
     }
   ]
 }
