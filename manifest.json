@@ -1,18 +1,18 @@
 {
-  "currentVersion": 14,
+  "currentVersion": 15,
   "formatListVersion": 0,
   "full": {
-    "version": 14,
-    "url": "https://raw.githubusercontent.com/ELINEAUAnthony/OPTCG-Catalog/main/full-14.json.gz",
-    "sha256": "10a549775e78728b3378e0a8da275f235e0109202078cae0957b578505e09462",
-    "bytes": 391998,
+    "version": 15,
+    "url": "https://raw.githubusercontent.com/ELINEAUAnthony/OPTCG-Catalog/main/full-15.json.gz",
+    "sha256": "2e691eb7bc5837b51aa77608e4e749f89cb98dfa84c67e952596c0d0d89ac811",
+    "bytes": 392138,
     "thumbsUrl": null,
     "thumbsBytes": null
   },
   "deltas": [],
   "embeddings": {
-    "url": "https://raw.githubusercontent.com/ELINEAUAnthony/OPTCG-Catalog/main/embeddings-8e7cef44206b.bin",
-    "sha256": "8e7cef44206b2989ce2798103ca23eb401802ffda26a9b26e6bf4b2497aaab69",
+    "url": "https://raw.githubusercontent.com/ELINEAUAnthony/OPTCG-Catalog/main/embeddings-17ca7867c8a3.bin",
+    "sha256": "17ca7867c8a3df91f582e3002e72c4c8a41d6261d1c556994ccb6c54ec94408b",
     "bytes": 2457077,
     "model": "card-embedder.tflite"
   }
