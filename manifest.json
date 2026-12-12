@@ -1,11 +1,11 @@
 {
-  "currentVersion": 15,
+  "currentVersion": 16,
   "formatListVersion": 0,
   "full": {
-    "version": 15,
-    "url": "https://raw.githubusercontent.com/ELINEAUAnthony/OPTCG-Catalog/main/full-15.json.gz",
-    "sha256": "2e691eb7bc5837b51aa77608e4e749f89cb98dfa84c67e952596c0d0d89ac811",
-    "bytes": 392138,
+    "version": 16,
+    "url": "https://raw.githubusercontent.com/ELINEAUAnthony/OPTCG-Catalog/main/full-16.json.gz",
+    "sha256": "b551acf48df2632d25596cac34a9de4d63e743425d46309a6ccfcec42bbdd343",
+    "bytes": 392301,
     "thumbsUrl": null,
     "thumbsBytes": null
   },
